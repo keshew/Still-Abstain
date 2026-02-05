@@ -6,14 +6,65 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		86AC51B12F3500A90010CF62 /* AppsFlyerLib in Frameworks */ = {isa = PBXBuildFile; productRef = 86AC51B02F3500A90010CF62 /* AppsFlyerLib */; };
+		86AC51B42F3500DD0010CF62 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 86AC51B32F3500DD0010CF62 /* FirebaseCore */; };
+		86AC51B62F3500DD0010CF62 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 86AC51B52F3500DD0010CF62 /* FirebaseMessaging */; };
+		86AC51CD2F3503660010CF62 /* NotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 86AC51C62F3503660010CF62 /* NotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		86AC51D62F3503780010CF62 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 86AC51D52F3503780010CF62 /* FirebaseMessaging */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		86AC51CB2F3503660010CF62 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8693D63C2F2985F700A2C8A6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 86AC51C52F3503660010CF62;
+			remoteInfo = NotificationService;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		86AC51D22F3503660010CF62 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				86AC51CD2F3503660010CF62 /* NotificationService.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		8693D6442F2985F700A2C8A6 /* Still Abstain.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Still Abstain.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		86AC51C62F3503660010CF62 /* NotificationService.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		86AC51CE2F3503660010CF62 /* Exceptions for "NotificationService" folder in "NotificationService" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 86AC51C52F3503660010CF62 /* NotificationService */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		8693D6462F2985F700A2C8A6 /* Still Abstain */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "Still Abstain";
+			sourceTree = "<group>";
+		};
+		86AC51C72F3503660010CF62 /* NotificationService */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				86AC51CE2F3503660010CF62 /* Exceptions for "NotificationService" folder in "NotificationService" target */,
+			);
+			path = NotificationService;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +74,17 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				86AC51B62F3500DD0010CF62 /* FirebaseMessaging in Frameworks */,
+				86AC51B42F3500DD0010CF62 /* FirebaseCore in Frameworks */,
+				86AC51B12F3500A90010CF62 /* AppsFlyerLib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		86AC51C32F3503660010CF62 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				86AC51D62F3503780010CF62 /* FirebaseMessaging in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +95,8 @@
 			isa = PBXGroup;
 			children = (
 				8693D6462F2985F700A2C8A6 /* Still Abstain */,
+				86AC51C72F3503660010CF62 /* NotificationService */,
+				86AC51D42F3503780010CF62 /* Frameworks */,
 				8693D6452F2985F700A2C8A6 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +105,16 @@
 			isa = PBXGroup;
 			children = (
 				8693D6442F2985F700A2C8A6 /* Still Abstain.app */,
+				86AC51C62F3503660010CF62 /* NotificationService.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		86AC51D42F3503780010CF62 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,20 +127,48 @@
 				8693D6402F2985F700A2C8A6 /* Sources */,
 				8693D6412F2985F700A2C8A6 /* Frameworks */,
 				8693D6422F2985F700A2C8A6 /* Resources */,
+				86AC51D22F3503660010CF62 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				86AC51CC2F3503660010CF62 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				8693D6462F2985F700A2C8A6 /* Still Abstain */,
 			);
 			name = "Still Abstain";
 			packageProductDependencies = (
+				86AC51B02F3500A90010CF62 /* AppsFlyerLib */,
+				86AC51B32F3500DD0010CF62 /* FirebaseCore */,
+				86AC51B52F3500DD0010CF62 /* FirebaseMessaging */,
 			);
 			productName = "Still Abstain";
 			productReference = 8693D6442F2985F700A2C8A6 /* Still Abstain.app */;
 			productType = "com.apple.product-type.application";
+		};
+		86AC51C52F3503660010CF62 /* NotificationService */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 86AC51CF2F3503660010CF62 /* Build configuration list for PBXNativeTarget "NotificationService" */;
+			buildPhases = (
+				86AC51C22F3503660010CF62 /* Sources */,
+				86AC51C32F3503660010CF62 /* Frameworks */,
+				86AC51C42F3503660010CF62 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				86AC51C72F3503660010CF62 /* NotificationService */,
+			);
+			name = NotificationService;
+			packageProductDependencies = (
+				86AC51D52F3503780010CF62 /* FirebaseMessaging */,
+			);
+			productName = NotificationService;
+			productReference = 86AC51C62F3503660010CF62 /* NotificationService.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,6 +183,9 @@
 					8693D6432F2985F700A2C8A6 = {
 						CreatedOnToolsVersion = 16.2;
 					};
+					86AC51C52F3503660010CF62 = {
+						CreatedOnToolsVersion = 16.2;
+					};
 				};
 			};
 			buildConfigurationList = 8693D63F2F2985F700A2C8A6 /* Build configuration list for PBXProject "Still Abstain" */;
@@ -94,18 +197,30 @@
 			);
 			mainGroup = 8693D63B2F2985F700A2C8A6;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				86AC51AF2F3500A90010CF62 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */,
+				86AC51B22F3500DD0010CF62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8693D6452F2985F700A2C8A6 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				8693D6432F2985F700A2C8A6 /* Still Abstain */,
+				86AC51C52F3503660010CF62 /* NotificationService */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		8693D6422F2985F700A2C8A6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		86AC51C42F3503660010CF62 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +237,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		86AC51C22F3503660010CF62 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		86AC51CC2F3503660010CF62 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 86AC51C52F3503660010CF62 /* NotificationService */;
+			targetProxy = 86AC51CB2F3503660010CF62 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		8693D6502F2985F900A2C8A6 /* Debug */ = {
@@ -249,11 +379,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Still Abstain/Still Abstain.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Still Abstain/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Still-Abstain-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app requires access to the camera to take photos and record videos.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We collect usage data to enhance app performance, improve features, and provide a better user experience. Your information remains secure and is not shared with third parties for advertising purposes.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -264,7 +398,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.app.stillabstain;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -282,11 +416,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Still Abstain/Still Abstain.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Still Abstain/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Still-Abstain-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app requires access to the camera to take photos and record videos.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We collect usage data to enhance app performance, improve features, and provide a better user experience. Your information remains secure and is not shared with third parties for advertising purposes.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -297,7 +435,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.app.stillabstain;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -307,6 +445,66 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		86AC51D02F3503660010CF62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NotificationService/NotificationService.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = PH7J58Y95Q;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationService/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotificationService;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.stillabstain.NotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = notifextension;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		86AC51D12F3503660010CF62 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NotificationService/NotificationService.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = PH7J58Y95Q;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationService/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotificationService;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.stillabstain.NotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = notifextension;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -331,7 +529,58 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		86AC51CF2F3503660010CF62 /* Build configuration list for PBXNativeTarget "NotificationService" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				86AC51D02F3503660010CF62 /* Debug */,
+				86AC51D12F3503660010CF62 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		86AC51AF2F3500A90010CF62 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.17.8;
+			};
+		};
+		86AC51B22F3500DD0010CF62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		86AC51B02F3500A90010CF62 /* AppsFlyerLib */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 86AC51AF2F3500A90010CF62 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */;
+			productName = AppsFlyerLib;
+		};
+		86AC51B32F3500DD0010CF62 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 86AC51B22F3500DD0010CF62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		86AC51B52F3500DD0010CF62 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 86AC51B22F3500DD0010CF62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		86AC51D52F3503780010CF62 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 86AC51B22F3500DD0010CF62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8693D63C2F2985F700A2C8A6 /* Project object */;
 }
